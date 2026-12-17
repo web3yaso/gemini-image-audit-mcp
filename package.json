@@ -1,0 +1,21 @@
+{
+  "name": "gemini-image-audit-mcp",
+  "version": "1.0.0",
+  "description": "Local MCP server for Gemini image generation, editing, C2PA and watermark checks",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "trust": "node src/trust.js"
+  },
+  "dependencies": {
+    "@contentauth/c2pa-node": "0.9.7",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "sharp": "0.35.4",
+    "zod": "4.6.7"
+  }
+}

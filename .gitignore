@@ -1,0 +1,11 @@
+node_modules/
+.env*
+*.pem
+*.key
+*.token
+*.jpg
+*.png
+*.webp
+*.tgz
+reports/
+.DS_Store
